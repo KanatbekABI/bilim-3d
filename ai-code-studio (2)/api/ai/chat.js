@@ -3,7 +3,7 @@
 // Кілт: Vercel → Settings → Environment Variables → GEMINI_API_KEY
 import { GoogleGenAI, ThinkingLevel } from '@google/genai';
 
-export const config = { maxDuration: 60 };
+
 
 function createAiClient() {
   const apiKey = process.env.GEMINI_API_KEY;
